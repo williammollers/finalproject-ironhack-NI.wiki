@@ -2,7 +2,7 @@ This is a list of all the individual places I have gotten data from.
 
 It is not just a list of homepages, it will be specific links. 
 
-This means that many websites will be repeated many times and if you look at this in a few years (December 2020), then some links may be broken. The advantage, however, is that you can then see exactly where I have taken specific data from.
+This means that many websites will be repeated many times and if you look at this in a few years from now (December 2020), then some links may be broken. The advantage, however, is that you can then see exactly where I have taken specific data from.
 
 
  
