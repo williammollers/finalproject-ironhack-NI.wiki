@@ -15,3 +15,7 @@ Age of Data
 Quality of Data
 * The census in NI is quite strictly carried out (it is basically compulsory) and where people are not captured, the census office has outlined a detailed approach to ensuring underepresented groups (e.g. young men) are represented fairly. 
 * The election data is limited in that turnout is never 100%, sitting more at about 60% of the total adult population. Therefore any assumptions about the remaining 40% of the population are hard to gauge and since any reunification referendum would be the greatest change in 100 years, it is likely that turnout would increase by some huge amounts. Potentially by double digit factors. 
+
+% versus Absolute figures
+* I decided to present everything in a % format because the data is from different years. 
+Although an absolute figure would be very helpful in an actual referendum, this is something that I simply ran out of time for during this analysis. 
